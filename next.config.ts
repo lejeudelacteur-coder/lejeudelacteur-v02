@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { ANCIENNES_CATEGORIES } from "./src/lib/themes";
 
 // Les adresses de Wix avec un accent (ex. /équipe) sont gardées telles
 // quelles pour le référencement : la page vit dans un dossier sans accent
@@ -30,6 +31,10 @@ const nextConfig: NextConfig = {
       // L'adresse sans accent renvoie vers l'adresse officielle (une seule
       // adresse par page pour Google)
       ...ADRESSES_ACCENTUEES.map(([source, destination]) => ({ source: destination, destination: source, permanent: true })),
+      // Les anciennes catégories du blog (Wix) : remplacées par les thèmes le 06/12/2026 (lib/themes.ts)
+      ...ANCIENNES_CATEGORIES.flatMap((c) =>
+        [...new Set([c, encodeURIComponent(c)])].map((x) => ({ source: `/news/categories/${x}`, destination: "/news", permanent: true }))
+      ),
       // Anciennes pages Wix regroupées
       { source: "/stages", destination: "/stages-casting", permanent: true },
       { source: "/formations", destination: "/", permanent: true },

@@ -1,4 +1,4 @@
-// Une catégorie du blog — mêmes adresses que sur Wix (/news/categories/<slug>).
+// Un THÈME du blog (06/12/2026, lib/themes.ts) : /news/categories/<slug>. Les anciennes catégories de Wix sont redirigées (next.config.ts).
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ListeArticles from "@/components/ListeArticles";
@@ -21,7 +21,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/new
   return {
     ...(enRecherche ? { robots: { index: false, follow: true } } : {}),
     title: `${c.nom} : le blog du Jeu de l'Acteur`,
-    description: `Les articles « ${c.nom} » du blog du Jeu de l'Acteur, école de comédiens à Avignon.`,
+    description: c.intro,
     alternates: { canonical: `/news/categories/${c.slug}` },
   };
 }
@@ -41,6 +41,7 @@ export default async function Categorie({ params, searchParams }: PageProps<"/ne
       recherche={recherche}
       page={page}
       actuelle={c.slug}
+      intro={c.intro}
     />
   );
 }

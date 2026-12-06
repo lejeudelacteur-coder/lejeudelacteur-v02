@@ -212,7 +212,17 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
       {/* pas de doublon : neuf articles citent déjà un guide dans leur texte */}
       {pilier && !htmlBrut.includes("iacteur.com/guides") && <LienGuide pilier={pilier} slug={a.slug} />}
 
-      {a.tags.length > 0 && <p className="text-sm text-secondaire">{a.tags.map((t) => `#${t.replace(/\s+/g, "")}`).join("  ")}</p>}
+      {/* LES THÈMES (06/12/2026) : à la place des hashtags de Wix (657 mots-clés trop vagues, non cliquables) */}
+      {a.categories.length > 0 && (
+        <nav aria-label="Thèmes de l'article" className="flex flex-wrap items-center gap-2 text-sm">
+          <span className="text-secondaire">{a.categories.length > 1 ? "Thèmes :" : "Thème :"}</span>
+          {a.categories.map((c) => (
+            <Link key={c.slug} href={`/news/categories/${encodeURIComponent(c.slug)}`} className="rounded-full border border-rouge px-3 py-1 text-rouge">
+              {c.nom}
+            </Link>
+          ))}
+        </nav>
+      )}
 
       {/* La pub de l'école et d'IACTEUR importée de Wix, APRÈS l'article, le guide et les hashtags ; images réduites */}
       {queue && (

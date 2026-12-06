@@ -27,6 +27,7 @@ export default function ListeArticles({
   page,
   actuelle,
   recherche = "",
+  intro,
 }: {
   titre: string;
   chapo: string;
@@ -35,6 +36,7 @@ export default function ListeArticles({
   page: number;
   actuelle?: string; // slug de la catégorie affichée
   recherche?: string;
+  intro?: string; // la présentation du thème (06/12/2026)
 }) {
   const pages = Math.max(1, Math.ceil(articles.length / PAR_PAGE));
   const affiches = articles.slice((page - 1) * PAR_PAGE, page * PAR_PAGE);
@@ -50,6 +52,7 @@ export default function ListeArticles({
       <header className="flex flex-col gap-4">
         <p className="font-accent text-3xl italic sm:text-4xl">{chapo}</p>
         <h1 className="font-affiche text-[3.2rem] uppercase leading-[0.95] sm:text-7xl">{titre}</h1>
+        {intro && <p className="max-w-3xl text-lg text-secondaire">{intro}</p>}
         {/* Recherche (David, 07/10) : un simple formulaire, sans JavaScript */}
         <form action={base} role="search" className="flex gap-2">
           <input

@@ -7,6 +7,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import index from "@/content/blog/index.json";
 import texte from "@/content/blog/texte.json";
+import { THEMES, themesDe } from "@/lib/themes";
 
 export type Article = {
   slug: string;
@@ -32,6 +33,8 @@ export const ARTICLES_MIS_DE_COTE = new Set(["la-sophrologie-pour-le-jeu-de-l-ac
 // Du plus récent au plus ancien
 export const ARTICLES = (index as Article[])
   .filter((a) => !ARTICLES_MIS_DE_COTE.has(a.slug))
+  // les catégories = les THÈMES par sujet (06/12/2026, lib/themes.ts), à la place de celles de Wix
+  .map((a) => ({ ...a, categories: themesDe(a.slug) }))
   .toSorted((a, b) => b.date.localeCompare(a.date));
 
 export function articleParSlug(slug: string) {
@@ -147,15 +150,10 @@ export function articleDesArchives(a: Article, deja: string[]): Article | undefi
 }
 
 export function categories() {
-  const m = new Map<string, { slug: string; nom: string; nombre: number }>();
-  for (const a of ARTICLES) {
-    for (const c of a.categories) {
-      const x = m.get(c.slug) ?? { ...c, nombre: 0 };
-      x.nombre++;
-      m.set(c.slug, x);
-    }
-  }
-  return [...m.values()].sort((a, b) => b.nombre - a.nombre);
+  // les thèmes, dans l'ordre choisi (lib/themes.ts), avec leur nombre d'articles
+  return THEMES.map((t) => ({ ...t, nombre: ARTICLES.filter((a) => a.categories.some((c) => c.slug === t.slug)).length })).filter(
+    (t) => t.nombre > 0
+  );
 }
 
 export const PAR_PAGE = 12;
