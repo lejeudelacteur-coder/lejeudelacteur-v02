@@ -1,5 +1,35 @@
 [
  {
+  "slug": "l-orange-au-cinema-le-parrain-orange-mecanique",
+  "fichier": "p171",
+  "titre": "L’orange au cinéma : pourquoi Le Parrain annonce la mort avec des oranges",
+  "date": "2026-12-08",
+  "modifie": "2026-12-08",
+  "description": "Le désert de Mad Max, les bougies de Barry Lyndon, les oranges du Parrain avant chaque drame, le titre d’Orange mécanique : ce que la couleur orange raconte au cinéma.",
+  "couverture": "orange-cinema-anjali.jpg",
+  "miniature": "orange-cinema-anjali-m.jpg",
+  "largeur": 1200,
+  "hauteur": 630,
+  "categories": [
+   {
+    "slug": "les-brèves",
+    "nom": "Les Brèves"
+   }
+  ],
+  "tags": [
+   "orange au cinéma",
+   "Le Parrain",
+   "oranges Le Parrain",
+   "Barry Lyndon",
+   "Mad Max Fury Road",
+   "Orange mécanique",
+   "couleur au cinéma",
+   "Coppola",
+   "Kubrick"
+  ],
+  "lecture": "4 min de lecture"
+ },
+ {
   "slug": "le-travail-a-l-image-formation-acteur-intensive-avignon",
   "fichier": "p170",
   "titre": "Le travail à l’image dans notre formation d’acteur intensive à Avignon",
