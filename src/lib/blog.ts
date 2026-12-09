@@ -113,7 +113,21 @@ function calculerVecteurs() {
   return res;
 }
 
+// « À LIRE AUSSI » CHOISIS À LA MAIN (09/12/2026, David) : quand le calcul par les mots tombe à côté. Spécial Noël :
+// celui qui offre un cadeau à un comédien l'offre à quelqu'un qui est déjà en cours ou qui travaille ; on lui
+// propose le casting, les castings qui viennent à lui, le texte (le CV d'acteur est déjà le lien dans le texte).
+const LIES_CHOISIS: Record<string, string[]> = {
+  "idees-cadeaux-noel-comedien": [
+    "comment-préparer-un-casting",
+    "casting-call-dans-iacteur-comment-ça-marche",
+    "preparer-un-casting-seul-travail-de-table",
+    "apprendre-son-texte-7-exercices-methode",
+  ],
+};
+
 export function articlesLies(a: Article, combien: number): Article[] {
+  const choisis = LIES_CHOISIS[a.slug];
+  if (choisis) return choisis.map((s) => ARTICLES.find((x) => x.slug === s)).filter((x): x is Article => !!x).slice(0, combien);
   vecteurs ??= calculerVecteurs();
   const va = vecteurs.get(a.slug);
   if (!va) return [];
