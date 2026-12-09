@@ -277,6 +277,7 @@ const ENCART_PAR_ARTICLE: Record<string, ChoixEncart> = {
   "former-des-acteurs-complets-scène-caméra-casting": "video",
   // AUCUN ENCART : la vie de l'école, les annonces et les articles où il n'aurait aucun sens
   "invitation-projection-de-fin-d-année-du-jeu-de-l-acteur": "aucun",
+  "idees-cadeaux-noel-comedien": "aucun", // Spécial Noël : le texte mène déjà à IACTEUR (idée 10)
   "cours-de-théâtre-à-avignon-comment-choisir": "aucun",
   "kandinsky-le-peintre-qui-entendait-les-couleurs": "aucun",
   "forum-des-métiers-de-l-image-à-avignon": "aucun",

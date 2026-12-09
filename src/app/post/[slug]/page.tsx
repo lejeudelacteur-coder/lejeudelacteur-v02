@@ -10,6 +10,7 @@ import { BoutonRouge } from "@/components/Scene";
 import BandeauIacteur from "@/components/BandeauIacteur";
 import EncartIacteur from "@/components/EncartIacteur";
 import { titreSansVeuve } from "@/lib/typo";
+import TitreGivre, { PREFIXE_NOEL } from "@/components/TitreGivre";
 import EncartVideoIacteur from "@/components/EncartVideoIacteur";
 import LienGuide from "@/components/LienGuide";
 import CtaArticle from "@/components/CtaArticle";
@@ -165,7 +166,16 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
             </>
           )}
         </nav>
-        <h1 className="font-affiche text-[2.6rem] uppercase leading-[0.98] sm:text-6xl">{titreSansVeuve(a.titre)}</h1>
+        <h1 className="font-affiche text-[2.6rem] uppercase leading-[0.98] sm:text-6xl">
+          {PREFIXE_NOEL.test(a.titre) ? (
+            <>
+              <TitreGivre />
+              <span className="mt-2 block">{titreSansVeuve(a.titre.replace(PREFIXE_NOEL, ""))}</span>
+            </>
+          ) : (
+            titreSansVeuve(a.titre)
+          )}
+        </h1>
         <p className="text-sm text-secondaire">
           David Rousseau · {dateFr(a.date)}
           {a.lecture && ` · ${a.lecture}`} <VuesDavid slug={a.slug} className="text-rouge" />

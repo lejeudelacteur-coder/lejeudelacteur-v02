@@ -1,5 +1,34 @@
 [
  {
+  "slug": "idees-cadeaux-noel-comedien",
+  "fichier": "p172",
+  "titre": "Spécial Noël : 10 idées de cadeaux pour un comédien",
+  "date": "2026-12-10",
+  "modifie": "2026-12-10",
+  "description": "Un cadeau de Noël pour un acteur ou une comédienne ? Livres, exposition, self-tape, séance photo, cours, carte cadeau : 10 idées pour tomber juste.",
+  "couverture": "cadeaux-noel-comedien.jpg",
+  "miniature": "cadeaux-noel-comedien-m.jpg",
+  "largeur": 1200,
+  "hauteur": 630,
+  "categories": [
+   {
+    "slug": "métier-d-acteur",
+    "nom": "Métier d'acteur"
+   }
+  ],
+  "tags": [
+   "cadeau comédien",
+   "idée cadeau acteur",
+   "cadeau de Noël acteur",
+   "cadeau théâtre",
+   "cadeau cinéma",
+   "exposition cinéma",
+   "self-tape",
+   "IACTEUR"
+  ],
+  "lecture": "5 min de lecture"
+ },
+ {
   "slug": "l-orange-au-cinema-le-parrain-orange-mecanique",
   "fichier": "p171",
   "titre": "L’orange au cinéma : pourquoi Le Parrain annonce la mort avec des oranges",

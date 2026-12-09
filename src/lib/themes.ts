@@ -68,6 +68,7 @@ const V: T = "vie-de-l-ecole";
 
 // Le premier thème est le principal (celui du fil d'Ariane en haut de l'article)
 export const THEMES_PAR_ARTICLE: Record<string, T[]> = {
+  "idees-cadeaux-noel-comedien": [C, D],
   "l-orange-au-cinema-le-parrain-orange-mecanique": [N, K],
   "le-travail-a-l-image-formation-acteur-intensive-avignon": [D, V],
   "preparer-un-casting-seul-travail-de-table": [C, E],
