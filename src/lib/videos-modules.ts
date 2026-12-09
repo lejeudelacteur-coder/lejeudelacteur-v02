@@ -4,18 +4,16 @@ import type { ModuleEncart } from "@/lib/blog";
 
 export type ShortModule = { id: string; titre: string };
 
+// DÉMOS RETIRÉES (09/12/2026, David) : les shorts montrent l'ancienne interface, avant la V3 ; un lecteur qui clique puis
+// arrive sur l'appli ne s'y retrouve plus. Les encarts gardent leur texte et leur bouton, sans vidéo, jusqu'aux
+// nouvelles démos. Anciens identifiants : solo J_Km9mNohXs · duo 4dcVQlES_Xo · replique cHxvYuVgcI0 ·
+// role qpyzDEJG3U8 · casting Qc1rlKZwDlY, oXynN2bNYyI · carriere 82oyKZORIvk, aMROLUdTaZc.
 export const SHORTS_PAR_MODULE: Record<ModuleEncart, ShortModule[]> = {
-  solo: [{ id: "J_Km9mNohXs", titre: "Un monologue écrit pour toi : SOLO" }],
-  duo: [{ id: "4dcVQlES_Xo", titre: "Une scène à deux écrite sur mesure : DUO" }],
-  replique: [{ id: "cHxvYuVgcI0", titre: "Apprendre son texte seul, avec la réplique : RÉPLIQUE" }],
-  role: [{ id: "qpyzDEJG3U8", titre: "Extraire tout ton rôle d'une pièce ou d'un scénario (gratuit)" }],
-  casting: [
-    { id: "Qc1rlKZwDlY", titre: "CASTING CALL : les castings viennent à toi" },
-    { id: "oXynN2bNYyI", titre: "Ta fiche casting d'acteur, prête à envoyer" },
-  ],
-  coach: [], // pas encore de short COACH : l'encart n'a que le texte et le bouton (à ajouter ici quand il existera)
-  carriere: [
-    { id: "82oyKZORIvk", titre: "Garder la trace de ta carrière d'acteur : CARRIÈRE" },
-    { id: "aMROLUdTaZc", titre: "Un carnet de contacts pour acteur : qui, quand, pourquoi" },
-  ],
+  solo: [],
+  duo: [],
+  replique: [],
+  role: [],
+  casting: [],
+  coach: [],
+  carriere: [],
 };
