@@ -255,6 +255,14 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
             <div>
               <BoutonRouge href="/cours-loisirs#contact">Mon cours d&apos;essai gratuit</BoutonRouge>
             </div>
+            {/* Pour les pros (09/12, David) : le Pro du lundi, sous le cours d'essai */}
+            <p className="mt-2 border-t border-rouge/40 pt-3">
+              Déjà comédien ?{" "}
+              <Link href="/cours-pros" className="font-bold underline hover:text-rouge">
+                Le Pro du lundi
+              </Link>{" "}
+              : quatre heures de jeu face caméra, le lundi soir, que l&apos;on rejoint à tout moment de l&apos;année.
+            </p>
           </section>
         }
         iacteur={<BandeauIacteur variante={versionBandeau} />}

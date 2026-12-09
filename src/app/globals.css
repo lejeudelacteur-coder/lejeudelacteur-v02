@@ -144,11 +144,6 @@ h3 {
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 0.5rem;
 }
-/* 2 petits portraits côte à côte (Spécial Noël, séances photo de l'école, 09/12) */
-.article-corps .galerie.deux {
-  grid-template-columns: repeat(2, 1fr);
-  max-width: 20rem;
-}
 .article-corps .bouton a {
   display: inline-block;
   background: var(--rouge);
@@ -185,6 +180,23 @@ h3 {
   margin-right: auto;
   text-align: center;
 }
+/* « Carton » d'un site partenaire, comme un aperçu de lien (Julie Reggiani, 09/12) */
+.article-corps a.carton {
+  display: block;
+  max-width: 30rem;
+  margin-top: 1.25rem;
+  border: 1px solid #333;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  text-decoration: none;
+  background: #1a1a1a;
+}
+.article-corps a.carton img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+.article-corps a.carton span { display: block; }
+.article-corps a.carton .carton-texte { padding: 0.75rem 1rem 0.9rem; line-height: 1.3; }
+.article-corps a.carton .carton-site { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.6; }
+.article-corps a.carton .carton-nom { margin-top: 0.25rem; font-weight: 700; font-size: 1.05rem; }
+.article-corps .credit-carton { display: block; margin-top: 0.5rem; font-size: 0.875rem; color: var(--secondaire); }
 .article-corps .tableau {
   overflow-x: auto;
 }
