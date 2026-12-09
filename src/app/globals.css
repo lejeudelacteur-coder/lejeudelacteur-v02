@@ -144,6 +144,15 @@ h3 {
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 0.5rem;
 }
+/* 4 portraits (Spécial Noël, 09/12) : 2 par ligne sur téléphone, 4 sur grand écran */
+.article-corps .galerie.quatre {
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (min-width: 640px) {
+  .article-corps .galerie.quatre {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
 .article-corps .bouton a {
   display: inline-block;
   background: var(--rouge);
