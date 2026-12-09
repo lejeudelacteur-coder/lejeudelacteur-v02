@@ -92,6 +92,9 @@ function couperVersLeTiers(html: string, part = 0.3): [string, string] {
   return [html, ""];
 }
 
+// Couvertures qui ne contiennent que le titre écrit : inutiles sous le titre de la page
+const COUVERTURE_TITRE_SEULEMENT = new Set(["idees-cadeaux-noel-comedien"]);
+
 export default async function Article({ params }: PageProps<"/post/[slug]">) {
   const a = articleParSlug(decoder((await params).slug));
   if (!a) notFound();
@@ -182,7 +185,8 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
         </p>
       </header>
 
-      {a.couverture && (
+      {/* Une couverture qui répète le titre (texte dans l'image) n'est pas montrée dans l'article : elle sert à la vignette et aux partages (09/12) */}
+      {a.couverture && !COUVERTURE_TITRE_SEULEMENT.has(a.slug) && (
         <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-surface">
           <Image src={`/blog/${a.couverture}`} alt={a.titre} fill priority sizes="(min-width: 768px) 720px, 100vw" className="object-cover" />
         </div>
