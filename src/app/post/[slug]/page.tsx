@@ -11,6 +11,7 @@ import BandeauIacteur from "@/components/BandeauIacteur";
 import EncartIacteur from "@/components/EncartIacteur";
 import { titreSansVeuve } from "@/lib/typo";
 import TitreGivre, { PREFIXE_NOEL } from "@/components/TitreGivre";
+import { NeigeDerriere, NeigeDevant } from "@/components/NeigeTitre";
 import EncartVideoIacteur from "@/components/EncartVideoIacteur";
 import LienGuide from "@/components/LienGuide";
 import CtaArticle from "@/components/CtaArticle";
@@ -94,6 +95,8 @@ function couperVersLeTiers(html: string, part = 0.3): [string, string] {
 
 // Couvertures qui ne contiennent que le titre écrit : inutiles sous le titre de la page
 const COUVERTURE_TITRE_SEULEMENT = new Set(["idees-cadeaux-noel-comedien"]);
+// Neige qui tombe en haut de ces articles (10/12/2026) : à vider après les fêtes
+const NEIGE_SLUGS = new Set(["idees-cadeaux-noel-comedien"]);
 
 export default async function Article({ params }: PageProps<"/post/[slug]">) {
   const a = articleParSlug(decoder((await params).slug));
@@ -155,7 +158,8 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-5 py-14">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      <header className="flex flex-col gap-4">
+      <header className={`flex flex-col gap-4${NEIGE_SLUGS.has(a.slug) ? " relative isolate" : ""}`}>
+        {NEIGE_SLUGS.has(a.slug) && <NeigeDerriere />}
         <nav className="font-mono text-[11px] font-black uppercase tracking-[0.15em] text-secondaire">
           <Link href="/news" className="underline">
             Le blog
@@ -183,6 +187,7 @@ export default async function Article({ params }: PageProps<"/post/[slug]">) {
           David Rousseau · {dateFr(a.date)}
           {a.lecture && ` · ${a.lecture}`} <VuesDavid slug={a.slug} className="text-rouge" />
         </p>
+        {NEIGE_SLUGS.has(a.slug) && <NeigeDevant />}
       </header>
 
       {/* Une couverture qui répète le titre (texte dans l'image) n'est pas montrée dans l'article : elle sert à la vignette et aux partages (09/12) */}

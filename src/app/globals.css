@@ -235,3 +235,17 @@ h3 {
   display: flex;
   justify-content: center;
 }
+
+/* NEIGE en haut de l'article Spécial Noël (10/12/2026, composant NeigeTitre) */
+.neige-couche { position: absolute; left: -1.25rem; right: -1.25rem; top: -3.5rem; bottom: -1.5rem; overflow: hidden; pointer-events: none; color: #f3ede4;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 75%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 75%, transparent 100%); }
+.neige-derriere { z-index: -1; }
+.neige-devant { z-index: 20; }
+.neige-couloir { position: absolute; top: 0; height: 100%; width: 0; animation: neige-tombe linear infinite; will-change: transform; }
+.neige-flocon { position: absolute; top: 0; left: 0; transform: translateY(-100%); animation: neige-balance ease-in-out infinite alternate; }
+.neige-devant .neige-flocon { filter: blur(1.5px); }
+.neige-point { border-radius: 9999px; background: currentColor; transform: scale(0.45); }
+@keyframes neige-tombe { from { transform: translateY(-8%); } to { transform: translateY(100%); } }
+@keyframes neige-balance { from { margin-left: calc(var(--balance) * -0.5); } to { margin-left: calc(var(--balance) * 0.5); } }
+@media (prefers-reduced-motion: reduce) { .neige-couloir, .neige-flocon { animation-play-state: paused; } }
