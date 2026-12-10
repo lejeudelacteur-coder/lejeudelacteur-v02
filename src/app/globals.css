@@ -244,7 +244,7 @@ h3 {
 .neige-devant { z-index: 20; }
 .neige-couloir { position: absolute; top: 0; height: 100%; width: 0; animation: neige-tombe linear infinite; will-change: transform; }
 .neige-flocon { position: absolute; top: 0; left: 0; transform: translateY(-100%); animation: neige-balance ease-in-out infinite alternate; }
-.neige-devant .neige-flocon { filter: blur(1.5px); }
+.neige-devant .neige-flocon { filter: blur(0.6px); }
 .neige-point { border-radius: 9999px; background: currentColor; transform: scale(0.45); }
 @keyframes neige-tombe { from { transform: translateY(-8%); } to { transform: translateY(100%); } }
 @keyframes neige-balance { from { margin-left: calc(var(--balance) * -0.5); } to { margin-left: calc(var(--balance) * 0.5); } }

@@ -22,18 +22,18 @@ function flocons(n: number, graine: number, devant: boolean): Flocon[] {
     const duree = devant ? 9 + r() * 6 : 8 + r() * 9;
     return {
       gauche: (i / n) * 100 + r() * (100 / n),
-      taille: devant ? 18 + r() * 12 : 6 + r() * 10,
+      taille: devant ? 12 + r() * 14 : 7 + r() * 11,
       duree,
       retard: -r() * duree,
       balance: (devant ? 18 : 10) + r() * 16,
-      opacite: devant ? 0.35 + r() * 0.2 : 0.45 + r() * 0.45,
+      opacite: devant ? 0.55 + r() * 0.3 : 0.55 + r() * 0.4,
       forme: devant || r() > 0.45 ? "etoile" : "point",
     };
   });
 }
 
-const DERRIERE = flocons(26, 1207, false);
-const DEVANT = flocons(7, 2512, true);
+const DERRIERE = flocons(44, 1207, false);
+const DEVANT = flocons(16, 2512, true);
 
 function Etoile() {
   return (
