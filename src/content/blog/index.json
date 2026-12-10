@@ -1,5 +1,35 @@
 [
  {
+  "slug": "le-stop-motion-au-cinema-coraline-monsieur-jack",
+  "fichier": "p173",
+  "titre": "Le stop motion au cinéma : Coraline, Monsieur Jack et l’animation image par image",
+  "date": "2026-12-11",
+  "modifie": "2026-12-11",
+  "description": "Comment fonctionne le stop motion, ce procédé qui fabrique le mouvement une photo après l’autre : Coraline, L’Étrange Noël de monsieur Jack, Les Noces funèbres, et ce que cette patience apprend à l’acteur.",
+  "couverture": "stop-motion-amaury-portrait.jpg",
+  "miniature": "stop-motion-amaury-portrait-m.jpg",
+  "largeur": 1200,
+  "hauteur": 630,
+  "categories": [
+   {
+    "slug": "les-brèves",
+    "nom": "Les Brèves"
+   }
+  ],
+  "tags": [
+   "stop motion",
+   "stop motion au cinéma",
+   "animation image par image",
+   "Coraline",
+   "L’Étrange Noël de monsieur Jack",
+   "Les Noces funèbres",
+   "Tim Burton",
+   "Henry Selick",
+   "animation"
+  ],
+  "lecture": "4 min de lecture"
+ },
+ {
   "slug": "idees-cadeaux-noel-comedien",
   "fichier": "p172",
   "titre": "Spécial Noël : 10 idées de cadeaux pour un comédien",

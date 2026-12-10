@@ -345,6 +345,7 @@ const ENCART_PAR_ARTICLE: Record<string, ChoixEncart> = {
   "le-found-footage-quand-la-caméra-devient-un-personnage": "casting",
   "le-lait-dans-orange-mécanique": "casting",
   "l-orange-au-cinema-le-parrain-orange-mecanique": "casting",
+  "le-stop-motion-au-cinema-coraline-monsieur-jack": "casting",
   "le-biopic-au-cinéma-quand-la-vie-devient-fiction": "casting",
   "le-plan-d-ensemble-au-cinéma-cadrer-l-espace-raconter-l-histoire": "casting",
   "tim-burton-johnny-depp-l-histoire-d-une-amitié-cinématographique-légendaire": "casting",
