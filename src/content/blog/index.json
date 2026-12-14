@@ -1,5 +1,34 @@
 [
  {
+  "slug": "premier-monologue-face-camera-cours-intensif",
+  "fichier": "p174",
+  "titre": "Premier monologue face caméra : cinq élèves du Cours Intensif passent à l’image",
+  "date": "2026-12-14",
+  "modifie": "2026-12-14",
+  "description": "Anjali, Loukas, Amaury, Mathias et Inès tournent leur premier monologue face caméra : ce que l’image demande à un comédien, moins montrer, choisir son regard, tenir le silence.",
+  "couverture": "premier-monologue-face-camera.jpg",
+  "miniature": "premier-monologue-face-camera-m.jpg",
+  "largeur": 1200,
+  "hauteur": 630,
+  "categories": [
+   {
+    "slug": "actualités",
+    "nom": "Actualités"
+   }
+  ],
+  "tags": [
+   "monologue face caméra",
+   "jeu face caméra",
+   "jouer à l’image",
+   "premier tournage",
+   "cours intensif",
+   "cours de théâtre et cinéma",
+   "monologue",
+   "Avignon"
+  ],
+  "lecture": "3 min de lecture"
+ },
+ {
   "slug": "le-stop-motion-au-cinema-coraline-monsieur-jack",
   "fichier": "p173",
   "titre": "Le stop motion au cinéma : Coraline, Monsieur Jack et l’animation image par image",
