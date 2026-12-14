@@ -208,8 +208,7 @@ export default function ComparatifImparato() {
       />
       <div className="article-corps">
         <p>
-          À l&apos;inscription, <strong>5 Répèt sont offertes</strong>. Et tant que ton solde est à zéro, une Répèt gratuite t&apos;attend
-          chaque semaine (elle ne vaut pas pour RÉPLIQUE).
+          À l&apos;inscription, <strong>3 Répèt sont offertes</strong>, à utiliser où tu veux, RÉPLIQUE compris.
         </p>
         <p>
           <strong>Pour RÉPLIQUE</strong> : 1 Répèt par scène préparée, et tu répètes cette scène autant que tu veux.
@@ -219,7 +218,7 @@ export default function ComparatifImparato() {
         <p>
           Les deux applications ne comptent pas de la même façon : Imparato vend un <strong>texte entier</strong> (une pièce complète, toutes les
           scènes, toutes les voix), IACTEUR travaille <strong>scène par scène</strong> avec les Répèt. Le prix dépend donc surtout de ce que tu
-          veux faire. Sans compter les offres de bienvenue ni la Répèt gratuite de la semaine, voici les situations les plus courantes.
+          veux faire. Sans compter les Répèt offertes à l&apos;inscription, voici les situations les plus courantes.
         </p>
       </div>
       <Tableau
