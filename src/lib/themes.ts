@@ -71,6 +71,7 @@ export const THEMES_PAR_ARTICLE: Record<string, T[]> = {
   "idees-cadeaux-noel-comedien": [C, D],
   "l-orange-au-cinema-le-parrain-orange-mecanique": [N, K],
   "le-stop-motion-au-cinema-coraline-monsieur-jack": [N, K],
+  "rocky-sylvester-stallone-pari-fou": [N, D],
   "premier-monologue-face-camera-cours-intensif": [V, E],
   "le-travail-a-l-image-formation-acteur-intensive-avignon": [D, V],
   "preparer-un-casting-seul-travail-de-table": [C, E],

@@ -1,11 +1,40 @@
 [
  {
+  "slug": "rocky-sylvester-stallone-pari-fou",
+  "fichier": "p175",
+  "titre": "Rocky : le pari de Sylvester Stallone, l’acteur que personne ne voulait",
+  "date": "2026-12-18",
+  "modifie": "2026-12-18",
+  "description": "Fauché, inconnu, Sylvester Stallone écrit Rocky en trois jours et refuse de vendre son scénario sans le rôle. La brève de Louka, élève du Jeu de l’Acteur.",
+  "couverture": "rocky-stallone-louka.jpg",
+  "miniature": "rocky-stallone-louka-m.jpg",
+  "largeur": 1200,
+  "hauteur": 630,
+  "categories": [
+   {
+    "slug": "les-brèves",
+    "nom": "Les Brèves"
+   }
+  ],
+  "tags": [
+   "Rocky",
+   "Sylvester Stallone",
+   "Stallone",
+   "Rocky 1976",
+   "histoire de Rocky",
+   "anecdote de cinéma",
+   "Oscar du meilleur film",
+   "Chuck Wepner"
+  ],
+  "lecture": "4 min de lecture"
+ },
+ {
   "slug": "premier-monologue-face-camera-cours-intensif",
   "fichier": "p174",
   "titre": "Premier monologue face caméra : cinq élèves du Cours Intensif passent à l’image",
   "date": "2026-12-14",
   "modifie": "2026-12-14",
-  "description": "Anjali, Loukas, Amaury, Mathias et Inès tournent leur premier monologue face caméra : ce que l’image demande à un comédien, moins montrer, choisir son regard, tenir le silence.",
+  "description": "Anjali, Louka, Amaury, Mathias et Inès tournent leur premier monologue face caméra : ce que l’image demande à un comédien, moins montrer, choisir son regard, tenir le silence.",
   "couverture": "premier-monologue-face-camera-v2.jpg",
   "miniature": "premier-monologue-face-camera-v2-m.jpg",
   "largeur": 1200,
