@@ -60,7 +60,15 @@ export default function Menu() {
       {ouvert && (
         <nav className="flex flex-col gap-4 border-t border-secondaire/15 px-5 py-5 lg:hidden">
           {LIENS.map((l) => (
-            <Link key={l.href} href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} className={`${lien(l.href)} text-2xl`}>
+            <Link
+              key={l.href}
+              href={l.href}
+              {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}
+              // Le menu se referme dès qu'on touche un lien (19/12, David : sur téléphone, il restait
+              // ouvert sur le blog et cachait les articles), même si la page est déjà celle-ci
+              onClick={() => setOuvert(false)}
+              className={`${lien(l.href)} text-2xl`}
+            >
               {l.label}
             </Link>
           ))}
