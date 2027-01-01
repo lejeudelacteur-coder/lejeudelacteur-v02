@@ -346,6 +346,7 @@ const ENCART_PAR_ARTICLE: Record<string, ChoixEncart> = {
   "le-lait-dans-orange-mécanique": "casting",
   "l-orange-au-cinema-le-parrain-orange-mecanique": "casting",
   "le-stop-motion-au-cinema-coraline-monsieur-jack": "casting",
+  "7-resolutions-acteur-2027": "solo",
   "rocky-sylvester-stallone-pari-fou": "solo",
   "premier-monologue-face-camera-cours-intensif": "solo",
   "le-biopic-au-cinéma-quand-la-vie-devient-fiction": "casting",
